@@ -195,6 +195,3 @@ THE BUILDER'S LAB is actively deployed and hosted on **AWS Amplify Hosting**:
 ---
 
 <sub>Built for the <strong>AWS Student Builder Challenge 2026</strong>. All metrics, projects, and deployment statuses are documented and verifiable.</sub>
-### 🎯 Off-Campus Code
-
-![Off Campus](https://img.shields.io/badge/Off--Campus-34NTBX-blue?style=for-the-badge)
