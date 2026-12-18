@@ -42,7 +42,7 @@ export function Contact() {
     {
       name: 'GeeksforGeeks',
       handle: 'tanush326k',
-      description: 'Campus Mantri profile, problem solving & technical write-ups.',
+      description: 'GFG Campus Mantri (Completed) profile, problem solving & technical write-ups.',
       url: profile.links.geeksforgeeks,
       icon: Code2,
       tag: 'DSA & Campus',

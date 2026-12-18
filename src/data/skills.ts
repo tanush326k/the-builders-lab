@@ -30,7 +30,7 @@ export const skillGroups: SkillGroup[] = [
     subtitle: 'Practical exposure to leading cloud platforms for hosting, containerization, and AI model invocation.',
     skills: [
       { name: 'Amazon Web Services (AWS)', stage: 'Hands-on exploration', note: 'Amplify Hosting, Bedrock APIs, IAM & S3' },
-      { name: 'Google Cloud Platform (GCP)', stage: 'Hands-on exploration', note: 'Cloud Run, Arcade labs & Gemini APIs' },
+      { name: 'Google Cloud Platform (GCP)', stage: 'Hands-on exploration', note: 'Cloud Run & Gemini APIs' },
       { name: 'Microsoft Cloud Technologies', stage: 'Currently learning', note: 'Azure fundamentals & MLSA learning paths' },
     ],
   },

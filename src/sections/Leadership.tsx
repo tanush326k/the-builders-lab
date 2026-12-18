@@ -153,8 +153,8 @@ export function Leadership() {
 
         </div>
 
-        {/* Secondary Leadership Roles (Google Product Expert, GFG Campus Mantri, Comet Affiliate) */}
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+        {/* Secondary Leadership Roles (GFG Campus Mantri, Comet Affiliate) */}
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
           {otherRoles.map((item, idx) => (
             <RevealOnScroll key={item.role} delay={0.14 + idx * 0.06}>
               <div className="h-full p-6 rounded-sm border border-[var(--color-border)] bg-[var(--color-surface)] flex flex-col justify-between hover:border-[var(--color-border-strong)] transition-colors">

@@ -87,21 +87,12 @@ export const profile = {
         'Serving as a student leader in the AWS Student Builder community, driving cloud education, demystifying AWS architectures, and helping fellow students build hands-on prototypes on AWS.',
     },
     {
-      role: 'Google Product Expert',
-      organization: 'Google',
-      period: 'Active Contributor',
-      badge: 'Bronze Tier',
-      description:
-        'Contributing user support and troubleshooting across Google product ecosystems in the Google Product Experts program, currently holding Bronze status.',
-      futureGoal: 'Consistently deepening community contributions with the long-term goal of advancing to higher tiers.',
-    },
-    {
       role: 'GFG Campus Mantri',
       organization: 'GeeksforGeeks',
-      period: 'June – December 2026',
-      badge: 'Campus Ambassador',
+      period: 'June – December 2026 (Completed)',
+      badge: 'Completed · Campus Ambassador',
       description:
-        'Represented GeeksforGeeks at CSI Wesley Institute of Technology and Science, fostering campus coding culture, organizing data structure challenges, and supporting peers in technical preparation.',
+        'Completed tenure representing GeeksforGeeks at CSI Wesley Institute of Technology and Science, fostering campus coding culture, organizing data structure challenges, and supporting peers in technical preparation.',
     },
     {
       role: 'Comet Student Affiliate Program',
@@ -119,6 +110,13 @@ export const profile = {
       date: '2026',
       outcome: 'Showcased verified project architecture; awarded an official AWS Builder jacket.',
       tag: 'Won AWS Jacket',
+    },
+    {
+      name: 'AWS Off-Campus Builder Meetup (Powered by GrowthX)',
+      category: 'In-Person Event',
+      date: 'December 9, 2026',
+      outcome: 'Selected among the Top 50 builders from Hyderabad for an exclusive off-campus gathering powered by GrowthX and sponsored by AWS, featuring builder interactions and great hospitality.',
+      tag: 'Top 50 Selected · Hyd',
     },
     {
       name: 'Google DevFest 2026',
@@ -156,13 +154,6 @@ export const profile = {
       tag: 'Live Hackathon',
     },
     {
-      name: 'Unstop 30 Days POTD',
-      category: 'Challenge',
-      date: 'May 2026',
-      outcome: 'Completed a 30-day Problem of the Day sprint, sharpening data structures, algorithmic logic, and consistency.',
-      tag: '30-Day Streak',
-    },
-    {
       name: 'GeeksforGeeks Technical Scripter',
       category: 'Challenge',
       date: 'April 2026',
@@ -175,13 +166,6 @@ export const profile = {
       date: '2026',
       outcome: 'Participated in structured prompt engineering competitions and AI application development sprints.',
       tag: 'Prompt Engineering',
-    },
-    {
-      name: 'Google Cloud Arcade',
-      category: 'Challenge',
-      date: '2025',
-      outcome: 'Completed hands-on Google Cloud infrastructure labs, earning the Novice tier recognition.',
-      tag: 'Novice Tier',
     },
     {
       name: 'MLH Hacktoberfest',
